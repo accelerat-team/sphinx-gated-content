@@ -52,5 +52,11 @@ docs = [
   "shibuya",
 ]
 
+[project.urls]
+Homepage = "https://github.com/accelerat-team/sphinx-gated-content"
+Repository = "https://github.com/accelerat-team/sphinx-gated-content"
+Issues = "https://github.com/accelerat-team/sphinx-gated-content/issues"
+Company = "https://accelerat.eu"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
