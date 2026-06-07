@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sphinx-gated-content"
+version = "0.1.0"
+description = "Build public and gated versions of Sphinx documentation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = [
+  "sphinx>=7",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest",
+  "beautifulsoup4",
+]
+docs = [
+  "furo",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
