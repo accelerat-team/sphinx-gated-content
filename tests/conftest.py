@@ -1,10 +1,11 @@
 from __future__ import annotations
 
-from pathlib import Path
-
 import pytest
+from pathlib import Path
 from sphinx.testing.util import SphinxTestApp
 
+PRIVATE_BODY = "This content is private and should not appear in public builds."
+PRIVATE_SEARCH_TOKEN = "PRIVATE_UNIQUE_SEARCH_TOKEN_12345"
 
 @pytest.fixture()
 def sphinx_project(tmp_path: Path) -> Path:
@@ -50,16 +51,15 @@ This content is public.
     )
 
     (srcdir / "private.rst").write_text(
-        """
+        f"""
 :private: true
 
 Private Page
 ============
 
-This content is private and should not appear in public builds.
+{PRIVATE_BODY}
 
-PRIVATE_UNIQUE_SEARCH_TOKEN_12345
-
+{PRIVATE_SEARCH_TOKEN}
 """.strip(),
         encoding="utf-8",
     )
@@ -71,8 +71,9 @@ def build_sphinx(
     srcdir: Path,
     *,
     public: bool,
-    theme: str = "classic",
+    theme: str = "alabaster",
 ) -> SphinxTestApp:
+    """Build a temporary Sphinx project for extension tests."""
     confoverrides = {
         "html_theme": theme,
         "gated_content_public_build": public,

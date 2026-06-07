@@ -1,14 +1,42 @@
 # Changelog
 
 All notable changes to this project will be documented in this file.
-This project follows semantic versioning.
 
-## 0.1.0
+This project follows Semantic Versioning.
+
+## [0.1.0] - 2026-06-07
 
 ### Added
 
-- Initial Sphinx extension skeleton.
-- Support for marking pages as private with page metadata.
-- Support for public and gated documentation builds.
-- Placeholder replacement for private pages in public builds.
-- HTML context variables for themes and templates.
+- Mark documentation pages as gated using page metadata:
+
+  ```rst
+  :private: true
+  ```
+
+- Generate two documentation variants from the same source tree:
+  - **Public build**: gated pages are replaced with a configurable placeholder.
+  - **Gated build**: all pages are rendered normally.
+
+- Configurable placeholder text for gated pages.
+
+- Configurable metadata key used to identify gated content.
+
+- Configurable lock icon for gated pages.
+
+- Removal of gated page content from public HTML output.
+
+- Removal of gated page content from the generated search index.
+
+- Sidebar lock indicators for supported themes.
+
+### Supported themes
+
+- Alabaster
+- Read the Docs Theme (`sphinx_rtd_theme`)
+- Shibuya
+
+### Tested with
+
+- Python 3.9+
+- Sphinx 7+

@@ -29,7 +29,7 @@ def test_public_build_adds_lock_to_sidebar_for_theme(
 
 
 @pytest.mark.parametrize("theme", THEMES)
-def test_paid_build_does_not_add_lock_to_sidebar_for_theme(
+def test_gated_build_does_not_add_lock_to_sidebar_for_theme(
     sphinx_project,
     theme,
 ):

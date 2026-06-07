@@ -3,3 +3,6 @@ pytest>=8.0
 beautifulsoup4>=4.12
 sphinx-rtd-theme>=3.0
 shibuya>=2026.5
+
+build>=1.2
+twine>=6.0
