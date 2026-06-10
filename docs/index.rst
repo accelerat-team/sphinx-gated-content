@@ -12,3 +12,4 @@ tree.
    examples
    public_page
    private_page
+   subdir/test_page_index

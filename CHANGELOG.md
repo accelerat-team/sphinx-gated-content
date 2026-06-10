@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project follows Semantic Versioning.
 
+## [0.2.0] - 2026-06-10
+
+### Bugfix
+
+- Fixed an issue with disappearing lock icon on current active page
+
 ## [0.1.0] - 2026-06-07
 
 ### Added
