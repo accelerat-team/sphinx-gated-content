@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "sphinx-gated-content"
-version = "0.2.0"
+version = "0.3.0"
 description = "Build public and gated versions of Sphinx documentation."
 readme = "README.md"
 requires-python = ">=3.9"

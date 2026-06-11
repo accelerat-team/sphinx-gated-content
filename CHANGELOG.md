@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 This project follows Semantic Versioning.
 
+## [0.3.0] - 2026-06-11
+
+### Added
+
+- Automatically removal of _sources from build folder
+- Automatically removal of private page from .inv
+
 ## [0.2.0] - 2026-06-10
 
 ### Bugfix

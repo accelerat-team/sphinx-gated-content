@@ -89,6 +89,9 @@ gated_content_public_build = True
 gated_content_private_metadata_key = "private"
 gated_content_lock_icon = "🔒"
 gated_content_placeholder = "This page is available with a subscription."
+
+# Prevent copying source files in public builds
+html_copy_source = not gated_content_public_build
 ```
 
 ## Supported Themes
@@ -102,6 +105,11 @@ Currently tested with:
 ## Security
 
 `sphinx-gated-content` removes gated page content from public HTML builds and excludes it from the generated search index.
+
+Additionally, it automatically:
+
+- Removes the `_sources` folder (contains original source files)
+- Filters `objects.inv` to remove references to private pages
 
 You should still verify any additional build outputs you publish, such as:
 

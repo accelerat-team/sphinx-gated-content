@@ -27,4 +27,7 @@ gated_content_private_metadata_key = "private"
 gated_content_lock_icon = "🔒"
 gated_content_placeholder = "This page is available with a subscription."
 
+# Prevent copying source files (.txt) in public builds to avoid exposing gated content
+html_copy_source = not gated_content_public_build
+
 html_theme = os.getenv("SPHINX_THEME", "alabaster")
