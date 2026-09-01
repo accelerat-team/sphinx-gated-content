@@ -102,6 +102,10 @@ Currently tested with:
 - Read the Docs Theme (`sphinx_rtd_theme`)
 - Shibuya
 
+The public/gated page filtering also applies to LaTeX output, which can be
+compiled to PDF with a TeX distribution. Lock icons and HTML-specific output
+cleanup do not apply to LaTeX/PDF builds.
+
 ## Security
 
 `sphinx-gated-content` removes gated page content from public HTML builds and excludes it from the generated search index.
@@ -113,7 +117,6 @@ Additionally, it automatically:
 
 You should still verify any additional build outputs you publish, such as:
 
-- PDFs
 - EPUB files
 - downloadable source archives
 - custom builders

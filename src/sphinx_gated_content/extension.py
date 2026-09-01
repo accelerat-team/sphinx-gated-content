@@ -122,7 +122,7 @@ def setup(app: Sphinx) -> dict[str, object]:
     app.add_config_value(CONFIG_PLACEHOLDER, DEFAULT_PLACEHOLDER, 'html')
 
     app.connect("doctree-read", collect_private_pages)
-    app.connect("doctree-resolved", replace_private_page_content)
+    app.connect("doctree-read", replace_private_page_content)
     app.connect("html-page-context", add_lock_context)
     app.connect("build-finished", _remove_sources_folder)
     app.connect("build-finished", _filter_objects_inventory)

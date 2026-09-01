@@ -43,6 +43,19 @@ In gated builds, private pages are rendered normally.
 
    SPHINX_GATED_PUBLIC=0 sphinx-build -b html docs docs/_build/gated
 
+LaTeX and PDF builds
+--------------------
+
+The same public/gated page filtering applies when building LaTeX output. A
+TeX distribution is required to compile that output to PDF:
+
+.. code-block:: bash
+
+   SPHINX_GATED_PUBLIC=1 sphinx-build -b latex docs docs/_build/latex
+   cd docs/_build/latex && make
+
+HTML-only features such as lock icons do not apply to LaTeX/PDF output.
+
 Configuration
 -------------
 

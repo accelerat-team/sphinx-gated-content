@@ -20,11 +20,12 @@ def _page_title(doctree) -> str:
     return title.astext()
 
 
-def replace_private_page_content(app, doctree, docname: str) -> None:
+def replace_private_page_content(app, doctree) -> None:
     """Replace gated page content with a placeholder in public builds."""
     if not getattr(app.config, CONFIG_PUBLIC_BUILD):
         return
 
+    docname = app.env.docname
     private_pages = getattr(app.env, PRIVATE_PAGES_ATTR, set())
 
     if docname not in private_pages:
