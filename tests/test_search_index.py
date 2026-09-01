@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from tests.conftest import PRIVATE_SEARCH_TOKEN
+from conftest import PRIVATE_SEARCH_TOKEN
 
 def test_private_content_not_in_search_index_for_public_build(public_app):
     searchindex = (

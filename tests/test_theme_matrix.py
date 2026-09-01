@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from tests.conftest import build_sphinx, PRIVATE_BODY, PRIVATE_SEARCH_TOKEN
+from conftest import build_sphinx, PRIVATE_BODY, PRIVATE_SEARCH_TOKEN
 
 THEMES = [
     "alabaster",

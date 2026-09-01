@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from sphinx.testing.util import SphinxTestApp
 
-from tests.conftest import PRIVATE_BODY
+from conftest import PRIVATE_BODY
 
 
 def _build_latex(srcdir, public: bool) -> SphinxTestApp:

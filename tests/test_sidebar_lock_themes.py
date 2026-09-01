@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import pytest
 
-from tests.conftest import build_sphinx
+from conftest import build_sphinx
 
 
 THEMES = [
