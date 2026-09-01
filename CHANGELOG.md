@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 This project follows Semantic Versioning.
 
+## [0.4.0] - 2026-09-01
+
+- Added preliminary support for Latex builds
+
 ## [0.3.0] - 2026-06-11
 
 ### Added

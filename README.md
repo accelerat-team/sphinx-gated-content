@@ -82,6 +82,16 @@ SPHINX_GATED_PUBLIC=0 \
 python -m sphinx -b html docs docs/_build/gated
 ```
 
+### Clearing the build cache
+
+When switching between public and gated builds or changing builders, clear the cache to ensure gating is correctly applied:
+
+```bash
+rm -rf docs/_build
+```
+
+Sphinx caches parsed doctrees by builder. If you don't clear the cache when switching build modes or builders, cached doctrees from previous builds may be reused, causing gating to not apply correctly (especially for LaTeX builds).
+
 ## Configuration
 
 ```python
