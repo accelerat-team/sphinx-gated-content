@@ -27,6 +27,13 @@ gated_content_private_metadata_key = "private"
 gated_content_lock_icon = "🔒"
 gated_content_placeholder = "This page is available with a subscription."
 
+# Replace Unicode emoji with a "lock" when building with Latex builder
+latex_elements = {
+    'preamble': r'''
+        \DeclareUnicodeCharacter{1F512}{[lock]}
+    ''',
+}
+
 # Prevent copying source files (.txt) in public builds to avoid exposing gated content
 html_copy_source = not gated_content_public_build
 
